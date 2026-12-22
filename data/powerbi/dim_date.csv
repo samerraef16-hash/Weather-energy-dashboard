@@ -726,3 +726,4 @@ date,year,quarter,month_number,month_name,month_short,year_month,day_of_week_num
 2026-12-26,2026,Q4,12,December,Dec,2026-12,7,Saturday,False,Winter
 2026-12-27,2026,Q4,12,December,Dec,2026-12,1,Sunday,True,Winter
 2026-12-28,2026,Q4,12,December,Dec,2026-12,2,Monday,True,Winter
+2026-12-29,2026,Q4,12,December,Dec,2026-12,3,Tuesday,True,Winter
