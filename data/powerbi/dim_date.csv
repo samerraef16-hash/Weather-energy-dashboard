@@ -735,3 +735,4 @@ date,year,quarter,month_number,month_name,month_short,year_month,day_of_week_num
 2027-01-04,2027,Q1,1,January,Jan,2027-01,2,Monday,True,Winter
 2027-01-05,2027,Q1,1,January,Jan,2027-01,3,Tuesday,True,Winter
 2027-01-06,2027,Q1,1,January,Jan,2027-01,4,Wednesday,True,Winter
+2027-01-07,2027,Q1,1,January,Jan,2027-01,5,Thursday,True,Winter
